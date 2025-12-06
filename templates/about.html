@@ -1,0 +1,15 @@
+{% load static %}
+{% if settings %}
+    <h1>{{ settings.title}}</h1>
+    <p>{{ settings.description }}</p>
+    {% if settings.logo %}
+        <img src="{{ settings.logo.url }}" alt="Логотип">
+    {% endif %}
+    <p>Телефон: {{ settings.phone }}</p>
+    <p>Email: {{ settings.email }}</p>
+    <p>Адрес: {{ settings.address }}</p>
+    <p>О нас: {{ settings.about }}</p>
+    <p>График работы: {{ settings.schedule }}</p>
+{% else %}
+    <p>Настройки сайта пока нет.</p>
+{% endif %}
